@@ -56,7 +56,7 @@ const VoiceAssistant: React.FC<VoiceAssistantProps> = ({ onClose }) => {
   useEffect(() => {
     const startSession = async () => {
       try {
-        const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY || "AIzaSyDjbqlaEx1S7oenQK3-lZPgMSGohu6MXr0" });
+        const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
         const inputCtx = new (window.AudioContext || (window as any).webkitAudioContext)({ sampleRate: 16000 });
         const outputCtx = new (window.AudioContext || (window as any).webkitAudioContext)({ sampleRate: 24000 });
         audioContextRef.current = outputCtx;

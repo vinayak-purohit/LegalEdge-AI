@@ -12,7 +12,7 @@ load_dotenv()
 
 # CONFIG
 # Use environment variable for API key
-API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyDjbqlaEx1S7oenQK3-lZPgMSGohu6MXr0")
+API_KEY = os.getenv("GEMINI_API_KEY")
 genai.configure(api_key=API_KEY)
 
 model_llm = genai.GenerativeModel("gemini-2.0-flash")
